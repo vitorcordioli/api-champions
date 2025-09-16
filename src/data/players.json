@@ -1,0 +1,306 @@
+[
+  {
+    "id": 1,
+    "name": "Lionel Messi",
+    "club": "Inter Miami",
+    "nationality": "Argentina",
+    "position": "Forward",
+    "statistics": {
+      "overall": 93,
+      "pace": 85,
+      "shooting": 92,
+      "passing": 91,
+      "dribbling": 95,
+      "defending": 40,
+      "physical": 68
+    }
+  },
+  {
+    "id": 2,
+    "name": "Cristiano Ronaldo",
+    "club": "Al Nassr",
+    "nationality": "Portugal",
+    "position": "Forward",
+    "statistics": {
+      "overall": 91,
+      "pace": 88,
+      "shooting": 93,
+      "passing": 81,
+      "dribbling": 89,
+      "defending": 35,
+      "physical": 78
+    }
+  },
+  {
+    "id": 3,
+    "name": "Kylian Mbappé",
+    "club": "Paris Saint-Germain",
+    "nationality": "France",
+    "position": "Forward",
+    "statistics": {
+      "overall": 92,
+      "pace": 96,
+      "shooting": 88,
+      "passing": 80,
+      "dribbling": 91,
+      "defending": 38,
+      "physical": 75
+    }
+  },
+  {
+    "id": 4,
+    "name": "Kevin De Bruyne",
+    "club": "Manchester City",
+    "nationality": "Belgium",
+    "position": "Midfielder",
+    "statistics": {
+      "overall": 91,
+      "pace": 75,
+      "shooting": 85,
+      "passing": 94,
+      "dribbling": 88,
+      "defending": 60,
+      "physical": 70
+    }
+  },
+  {
+    "id": 5,
+    "name": "Virgil van Dijk",
+    "club": "Liverpool",
+    "nationality": "Netherlands",
+    "position": "Defender",
+    "statistics": {
+      "overall": 90,
+      "pace": 77,
+      "shooting": 60,
+      "passing": 80,
+      "dribbling": 65,
+      "defending": 92,
+      "physical": 85
+    }
+  },
+  {
+    "id": 6,
+    "name": "Mohamed Salah",
+    "club": "Liverpool",
+    "nationality": "Egypt",
+    "position": "Forward",
+    "statistics": {
+      "overall": 89,
+      "pace": 92,
+      "shooting": 88,
+      "passing": 80,
+      "dribbling": 90,
+      "defending": 45,
+      "physical": 68
+    }
+  },
+  {
+    "id": 7,
+    "name": "Erling Haaland",
+    "club": "Manchester City",
+    "nationality": "Norway",
+    "position": "Forward",
+    "statistics": {
+      "overall": 91,
+      "pace": 89,
+      "shooting": 94,
+      "passing": 75,
+      "dribbling": 85,
+      "defending": 40,
+      "physical": 88
+    }
+  },
+  {
+    "id": 8,
+    "name": "Luka Modrić",
+    "club": "Real Madrid",
+    "nationality": "Croatia",
+    "position": "Midfielder",
+    "statistics": {
+      "overall": 87,
+      "pace": 72,
+      "shooting": 76,
+      "passing": 91,
+      "dribbling": 90,
+      "defending": 70,
+      "physical": 65
+    }
+  },
+  {
+    "id": 9,
+    "name": "Neymar Jr.",
+    "club": "Al Hilal",
+    "nationality": "Brazil",
+    "position": "Forward",
+    "statistics": {
+      "overall": 91,
+      "pace": 91,
+      "shooting": 85,
+      "passing": 87,
+      "dribbling": 94,
+      "defending": 42,
+      "physical": 67
+    }
+  },
+  {
+    "id": 10,
+    "name": "Joshua Kimmich",
+    "club": "Bayern Munich",
+    "nationality": "Germany",
+    "position": "Midfielder",
+    "statistics": {
+      "overall": 90,
+      "pace": 78,
+      "shooting": 75,
+      "passing": 88,
+      "dribbling": 82,
+      "defending": 89,
+      "physical": 80
+    }
+  },
+  {
+    "id": 11,
+    "name": "Jude Bellingham",
+    "club": "Real Madrid",
+    "nationality": "England",
+    "position": "Midfielder",
+    "statistics": {
+      "overall": 89,
+      "pace": 83,
+      "shooting": 82,
+      "passing": 85,
+      "dribbling": 86,
+      "defending": 75,
+      "physical": 84
+    }
+  },
+  {
+    "id": 12,
+    "name": "Robert Lewandowski",
+    "club": "Barcelona",
+    "nationality": "Poland",
+    "position": "Forward",
+    "statistics": {
+      "overall": 90,
+      "pace": 78,
+      "shooting": 94,
+      "passing": 78,
+      "dribbling": 84,
+      "defending": 45,
+      "physical": 80
+    }
+  },
+  {
+    "id": 13,
+    "name": "Karim Benzema",
+    "club": "Al Ittihad",
+    "nationality": "France",
+    "position": "Forward",
+    "statistics": {
+      "overall": 88,
+      "pace": 84,
+      "shooting": 91,
+      "passing": 80,
+      "dribbling": 87,
+      "defending": 38,
+      "physical": 79
+    }
+  },
+  {
+    "id": 14,
+    "name": "Trent Alexander-Arnold",
+    "club": "Liverpool",
+    "nationality": "England",
+    "position": "Defender",
+    "statistics": {
+      "overall": 88,
+      "pace": 80,
+      "shooting": 75,
+      "passing": 90,
+      "dribbling": 82,
+      "defending": 80,
+      "physical": 75
+    }
+  },
+  {
+    "id": 15,
+    "name": "Harry Kane",
+    "club": "Bayern Munich",
+    "nationality": "England",
+    "position": "Forward",
+    "statistics": {
+      "overall": 89,
+      "pace": 78,
+      "shooting": 92,
+      "passing": 81,
+      "dribbling": 80,
+      "defending": 40,
+      "physical": 82
+    }
+  },
+  {
+    "id": 16,
+    "name": "Raphaël Varane",
+    "club": "Manchester United",
+    "nationality": "France",
+    "position": "Defender",
+    "statistics": {
+      "overall": 87,
+      "pace": 82,
+      "shooting": 55,
+      "passing": 74,
+      "dribbling": 65,
+      "defending": 89,
+      "physical": 84
+    }
+  },
+  {
+    "id": 17,
+    "name": "David Beckham",
+    "club": "Retired",
+    "nationality": "England",
+    "position": "Midfielder",
+    "statistics": {
+      "overall": 87,
+      "pace": 78,
+      "shooting": 84,
+      "passing": 92,
+      "dribbling": 85,
+      "defending": 71,
+      "physical": 78
+    }
+  },
+  {
+    "id": 18,
+    "name": "Pelé",
+    "club": "Retired",
+    "nationality": "Brazil",
+    "position": "Forward",
+    "statistics": {
+      "overall": 94,
+      "pace": 90,
+      "shooting": 95,
+      "passing": 91,
+      "dribbling": 95,
+      "defending": 50,
+      "physical": 80
+    }
+  },
+  {
+    "id": 19,
+    "name": "Zinedine Zidane",
+    "club": "Retired",
+    "nationality": "France",
+    "position": "Midfielder",
+    "statistics": {
+      "overall": 92,
+      "pace": 74,
+      "shooting": 88,
+      "passing": 93,
+      "dribbling": 92,
+      "defending": 60,
+      "physical": 75
+    }
+  }
+]
